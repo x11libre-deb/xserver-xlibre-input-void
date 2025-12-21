@@ -22,10 +22,10 @@ dnl Process this file with autoconf to produce a configure script
 
 # Initialize Autoconf
 AC_PREREQ([2.60])
-AC_INIT([xf86-input-void],
-        [1.4.2],
-        [https://gitlab.freedesktop.org/xorg/driver/xf86-input-void/-/issues],
-        xf86-input-void)
+AC_INIT([xlibre-xf86-input-void],
+        [25.0.0],
+        [https://github.com/X11Libre/xf86-input-void/issues],
+        [xlibre-xf86-input-void])
 AC_CONFIG_SRCDIR([Makefile.am])
 AC_CONFIG_AUX_DIR(.)
 AC_CONFIG_HEADERS([config.h])
@@ -36,11 +36,8 @@ AM_INIT_AUTOMAKE([foreign dist-xz])
 # Initialize libtool
 LT_INIT([disable-static])
 
-DRIVER_NAME=void
-AC_SUBST([DRIVER_NAME])
-
 # Require X.Org macros 1.8 or later for MAN_SUBSTS set by XORG_MANPAGE_SECTIONS
-m4_ifndef([XORG_MACROS_VERSION], 
+m4_ifndef([XORG_MACROS_VERSION],
           [m4_fatal([must install xorg-macros 1.8 or later before running autoconf/autogen])])
 XORG_MACROS_VERSION(1.8)
 XORG_DEFAULT_OPTIONS
@@ -57,7 +54,7 @@ inputdir=${moduledir}/input
 AC_SUBST(inputdir)
 
 # Checks for pkg-config packages
-PKG_CHECK_MODULES(XORG, [xorg-server >= 1.9.99.1] xproto)
+PKG_CHECK_MODULES(XORG, [xorg-server >= 1.18] xproto)
 
 AC_CONFIG_FILES([Makefile
 		src/Makefile
