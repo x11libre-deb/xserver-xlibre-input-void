@@ -13,8 +13,8 @@ Build-Depends:
  x11proto-input-dev,
  xutils-dev (>= 1:7.5+4)
 Standards-Version: 3.9.1
-Vcs-Git: https://github.com/xlibre-deb/xserver-xlibre-input-void.git
-Vcs-Browser: https://github.com/xlibre-deb/xserver-xlibre-input-void
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-void.git
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-void
 Homepage: https://github.com/X11Libre
 
 Package: xserver-xlibre-input-void
